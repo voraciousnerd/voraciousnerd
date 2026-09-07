@@ -5,7 +5,7 @@ Who am I? It could get philosophical... but to keep it grounded:
 I am pursuing an Integrated MEng in **Electrical & Computer Engineering** at the **National Technical University of Athens**. 
 
 My main areas of interest are: 
-- Embedded Systems
+- Embedded Systems & Digital Design
 - Digital Signal Processing
 - Satellite and Space Applications
 - RF Engineering & Antennas
