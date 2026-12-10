@@ -22,6 +22,7 @@ My main areas of interest are:
 
 ### EDA / Electronics / RF
 ![Vivado](https://img.shields.io/badge/AMD_Vivado-E01F27?style=for-the-badge&logo=amd&logoColor=white)
+![Vitis](https://img.shields.io/badge/AMD_Vitis-E01F27?style=for-the-badge&logo=amd&logoColor=white)
 ![LTSpice](https://img.shields.io/badge/LTspice-A00000?style=for-the-badge)
 ![HFSS](https://img.shields.io/badge/Ansys_HFSS-FFB71B?style=for-the-badge)
 ![ADS](https://img.shields.io/badge/Keysight_ADS-BD1E1E?style=for-the-badge)
