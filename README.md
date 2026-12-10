@@ -12,8 +12,6 @@ My main areas of interest are:
 - Wireless Telecommunications
 - Satellites, Radar & Antennas
 
-## Tech Stack
-
 ### Languages
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -25,7 +23,6 @@ My main areas of interest are:
 ### EDA / Electronics / RF
 ![Vivado](https://img.shields.io/badge/Xilinx_Vivado-E01F27?style=for-the-badge)
 ![LTSpice](https://img.shields.io/badge/LTspice-A00000?style=for-the-badge)
-![Microwind](https://img.shields.io/badge/Microwind-0055A4?style=for-the-badge)
 ![HFSS](https://img.shields.io/badge/Ansys_HFSS-FFB71B?style=for-the-badge)
 ![ADS](https://img.shields.io/badge/Keysight_ADS-BD1E1E?style=for-the-badge)
 
@@ -34,7 +31,6 @@ My main areas of interest are:
 ![Fedora](https://img.shields.io/badge/Linux-Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 
 ---
 
