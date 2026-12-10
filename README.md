@@ -1,25 +1,26 @@
-## 🪐 Hi! I'm Dionysis
+## Hi! I'm Dionysis
 
 Who am I? It could get philosophical... but to keep it grounded: 
 
 I am pursuing an Integrated MEng in **Electrical & Computer Engineering** at the **National Technical University of Athens**. 
 
+As a final-year student, I'm working towards a thesis that combines **Telecommunications** & **Embedded Systems**
+
 My main areas of interest are: 
 - Embedded Systems & Digital Design
-- Digital Signal Processing
-- Satellite and Space Applications
-- RF Engineering & Antennas
-- Wireless and Optical Communications
+- Signal Processing, ML & Pattern Recognition
+- Wireless Telecommunications
+- Satellites, Radar & Antennas
 
 ## Tech Stack
 
 ### Languages
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=Mathworks&logoColor=white)
 ![VHDL](https://img.shields.io/badge/VHDL-543978?style=for-the-badge)
 ![Assembly](https://img.shields.io/badge/AVR_Assembly-6E4C13?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=Mathworks&logoColor=white)
 
 ### EDA / Electronics / RF
 ![Vivado](https://img.shields.io/badge/Xilinx_Vivado-E01F27?style=for-the-badge)
