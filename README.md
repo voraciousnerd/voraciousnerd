@@ -1,10 +1,10 @@
-## Hi! I'm Dionysis
+## 👾 Hi! I'm Dionysis
 
-Who am I? It could get philosophical... but to keep it grounded: 
+Who am I? That's a tough one, but:
 
 I am pursuing an Integrated MEng in **Electrical & Computer Engineering** at the **National Technical University of Athens**. 
 
-As a final-year student, I'm working towards a thesis that combines **Telecommunications** & **Embedded Systems**
+As a final-year student, I'm working towards a thesis that combines **Telecommunications** & **Digital Hardware**.
 
 My main areas of interest are: 
 - Embedded Systems & Digital Design
